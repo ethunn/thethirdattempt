@@ -1,0 +1,283 @@
+html{
+    scroll-behavior: smooth;
+    animation-duration: 100ms;
+}
+
+body{
+    background:#020024;
+    background: linear-gradient(90deg,rgb(0, 0, 0)35%,rgba(0,212,255,1) 100%);
+    
+}
+
+
+
+.navlinks ul{
+    display: flex;
+    gap:20px;
+}
+
+.topbar h3{
+    display: flex;
+    
+}
+
+.title{
+    margin-left: 200px
+}
+.yellowbar{
+    background-color: yellow;
+    height:5px ;
+    margin-bottom: 45px;
+}
+
+.yellowbar-b{
+    background-color: yellow;
+    height:5px ;
+    margin-top: 45px;
+}
+
+.nav{
+    background-color: rgb(32, 36, 38);
+    min-height: 65px;
+    box-shadow:rgb(11, 12, 16) 0px 5px 10px 0px;
+    display:flex;
+    justify-content: space-between;
+    padding:10px 0;
+    
+}
+
+.nav img{
+    height:70px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+
+.navlinks ul{
+    margin-top:20px;
+}
+
+.navlinks li a{
+    background-color: yellow;
+    border-radius: 25px;
+   
+    padding: 10px 20px;
+    box-shadow:rgb(11, 12, 16) 0px 5px 10px 0px;
+    margin-right: 20px;
+    color: rgb(0, 34, 64);
+    
+}
+
+.navlinks li a:hover{
+    background-color:rgb(0, 34, 64) ;
+    color:yellow ;
+    
+}
+
+
+.intro{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.intro img{
+    width: 100%;
+    border-radius: 5px;
+
+    
+}
+
+.box1{
+    background-color: rgb(32, 36, 38);
+    padding: 10px;
+    height: 445px;
+    width: 20%;
+    overflow-y: scroll;
+    border-radius: 5px;
+}
+
+.box1-rev{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(32, 36, 38);
+    padding: 10px;
+    height: 445px;
+    width: 20%;
+    overflow-y: scroll;
+    color: rgb(2, 6, 82);
+    border-radius: 5px;
+}
+.box1-rev h3{
+    color:aliceblue
+}
+
+.box1-rev img{
+    width:85px
+
+}
+
+.box1-rev li h3 {
+     color: rgb(2, 6, 82);
+}
+
+.box1-rev li {
+    background-color: rgb(187, 230, 255);
+    margin-top: 15px;
+}
+
+.roboto{
+    text-align: center;
+    font-size: 20px;
+}
+.introtxt{
+    min-width: 900px ;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+    background-color: rgb(32, 36, 38);
+    padding: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+    box-shadow:rgb(11, 12, 16) 0px 5px 10px 0px;
+    color: rgb(231, 232, 255);
+    border-radius: 5px;
+}
+
+.footer{
+    min-width: 900px ;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+    background-color:  rgb(32, 36, 38);
+    padding: 15px;
+    padding-top: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+    box-shadow:rgb(11, 12, 16) 0px 5px 10px 0px;
+    color:aliceblue;
+    border-radius: 5px;
+}
+
+
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 450;
+  font-style: normal;
+}
+
+.subtitle{
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding: 45px;
+}
+
+.posters{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.posters img{
+    height: 270px;
+    max-width: fit-content;
+    margin: 30px;
+    justify-self: center;
+    
+}
+
+.posters img:hover{
+
+    box-shadow:rgb(232, 234, 255) 0px 0px 15px 0px;
+}
+
+
+.bottom{
+    background-color: rgb(32, 36, 38);
+    min-height: 50px;
+    color:#ffffff;
+    padding: 20px;
+}
+
+
+
+.summary img{
+    max-height: 450px;
+
+    
+}
+.summary ul{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+    max-height: 350px;
+}
+
+.summary p{
+    font-size: 21px;
+}
+
+.rating ul{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin-left: 10px;
+    margin-right: 10px;
+    max-height: 350px;
+}
+.box{
+    background-color: rgb(187, 230, 255);
+    padding: 10px;
+    min-height: 150px;
+    grid-column: span 2;
+    border-radius: 5px;
+
+}
+
+
+
+.scroll{
+    margin-left: 16.5%;
+    max-width: 1000px;
+    margin-top: 90px;
+    margin-bottom: 120px;
+}
+.scroll ul{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(1fr);
+    gap: 8px;
+    margin-left: 100px;
+    margin-right: 100px;
+    overflow-x: scroll;
+    background-color:rgb(32, 36, 38); 
+    border-width: 5px;
+    border-top: yellow;
+    border-bottom: yellow;
+    border-radius: 5px;
+}
+
+.scroll img{
+    height: 250px;
+    max-width: fit-content;
+    margin: 30px;
+    justify-self: center;
+    
+}
+.scroll img:hover{
+    box-shadow:rgb(232, 234, 255) 1px 1px 15px 1px;
+}
+
+
+
